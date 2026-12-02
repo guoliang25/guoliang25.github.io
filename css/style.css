@@ -504,6 +504,34 @@ h3 {
   font-family: 'SF Mono', 'Menlo', monospace;
 }
 
+/* Compact one-line publication entries */
+.pub-list.compact li {
+  margin-bottom: 7px;
+  line-height: 1.5;
+}
+
+.pub-list.compact .pub-venue {
+  font-size: 0.8rem;
+  color: #999;
+  font-family: 'SF Mono', 'Menlo', monospace;
+  margin-left: 8px;
+  white-space: nowrap;
+}
+
+.pub-list.compact .pub-tag {
+  display: inline-block;
+  font-size: 0.72rem;
+  font-weight: 600;
+  line-height: 1.4;
+  padding: 0 7px;
+  margin-left: 8px;
+  border-radius: 9px;
+  border: 1px solid #d4d4d8;
+  color: #71717a;
+  vertical-align: 1px;
+  white-space: nowrap;
+}
+
 .patent-granted {
   font-size: 0.85rem;
   color: #16a34a;
